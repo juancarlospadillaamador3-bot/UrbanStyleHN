@@ -1,0 +1,1 @@
+document.addEventListener('DOMContentLoaded', function(){var form=document.getElementById('contactForm');if(form){form.addEventListener('submit',function(e){e.preventDefault();document.getElementById('respuesta').textContent='¡Gracias! El formulario se validó correctamente (demostración).';form.reset();});}});

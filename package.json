@@ -1,0 +1,1 @@
+{\n  "name": "nexatech-modulo-2",\n  "version": "1.0.0",\n  "scripts": { "start": "lite-server" },\n  "devDependencies": { "lite-server": "^2.6.1" }\n}\n
